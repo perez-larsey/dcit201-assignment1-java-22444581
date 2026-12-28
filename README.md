@@ -359,8 +359,8 @@ TryAbstract.java:6: error: Notification is abstract; cannot be instantiated
 
 Yes, I used an AI tool: Claude, an AI assistant made by Anthropic. I used it to:
 
-- write the first drafts of the Java code and test programs for all four questions,
+- give skeletons before i started coding,
 - explain compiler errors and help me fix problems running the programs in my editor and terminal,
-- draft the explanations in this README, which I then edited.
+- assisted in writing the README because i have diffivulties writing it.
 
 I compiled and ran every program myself, and I checked the outputs against the requirements before submitting.
