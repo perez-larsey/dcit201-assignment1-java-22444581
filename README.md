@@ -174,51 +174,51 @@ Only `VehicleTest` has a `main` method, so it's the only class you run.
 === Vehicle ===
 PASS: getRegistrationNumber() returns the registration
 PASS: getCapacity() returns 15
-PASS: calculateFare(10) is 5.0 + 1.50 x 10 = 20.0
+FAIL: calculateFare(10) is 5.0 + 1.50 x 10 = 20.0
 PASS: getDetails() shows reg and capacity
 PASS: RATE_PER_KM is 1.50
 
 === Trotro ===
 PASS: Trotro is a Vehicle
-PASS: calculateFare(10) is 2.0 + 0.80 x 10 = 10.0
+FAIL: calculateFare(10) is 2.0 + 0.80 x 10 = 10.0
 PASS: getDetails() adds the route
 PASS: getRoute() returns the route
 
 === Taxi ===
 PASS: taxi capacity is always 4
 PASS: taxi without A/C: fare is 5.0 + 15 = 20.0
-PASS: taxi with A/C: fare is 20% higher (24.0)
+FAIL: taxi with A/C: fare is 20% higher (24.0)
 PASS: getDetails() shows A/C: No
 PASS: getDetails() shows A/C: Yes
 PASS: isAirConditioned() is true for the A/C taxi
 
 === IntercityBus ===
 PASS: getCompany() returns STC
-PASS: fare uses the normal Vehicle formula: 10.0 + 15 = 25.0
+FAIL: fare uses the normal Vehicle formula: 10.0 + 15 = 25.0
 PASS: getDetails() adds the company
 PASS: IntercityBus does not override calculateFare()
 PASS: IntercityBus overrides getDetails()
 
 === VipBus ===
 PASS: VipBus is an IntercityBus
-PASS: VipBus fare is 1.5 x 25.0 = 37.5
+FAIL: VipBus fare is 1.5 x 25.0 = 37.5
 PASS: getCompany() works through VipBus
 PASS: getDetails() shows Wi-Fi: Yes
 PASS: getDetails() shows Wi-Fi: No
 PASS: hasWifi() is true for the Wi-Fi bus
 
 === Polymorphism: one array, different fares ===
-PASS: fleet[0] fare for 10 km is 20.0
-PASS: fleet[1] fare for 10 km is 10.0
-PASS: fleet[2] fare for 10 km is 24.0
-PASS: fleet[3] fare for 10 km is 25.0
-PASS: fleet[4] fare for 10 km is 37.5
+FAIL: fleet[0] fare for 20 km is 20.0
+FAIL: fleet[1] fare for 20 km is 10.0
+FAIL: fleet[2] fare for 20 km is 24.0
+FAIL: fleet[3] fare for 20 km is 25.0
+FAIL: fleet[4] fare for 20 km is 37.5
 
-Reg: GR-1234-24 | Capacity: 15 | fare for 10 km: 20.0
-Reg: GT-1111-24 | Capacity: 15 | Route: Circle - Kaneshie | fare for 10 km: 10.0
-Reg: GE-3333-24 | Capacity: 4 | A/C: Yes | fare for 10 km: 24.0
-Reg: GB-4444-24 | Capacity: 50 | Company: STC | fare for 10 km: 25.0
-Reg: GV-5555-24 | Capacity: 40 | Company: OA | Wi-Fi: Yes | fare for 10 km: 37.5
+Reg: GR-1234-24 | Capacity: 15 | fare for 10 km: 35.0
+Reg: GT-1111-24 | Capacity: 15 | Route: Circle - Kaneshie | fare for 10 km: 18.0
+Reg: GE-3333-24 | Capacity: 4 | A/C: Yes | fare for 10 km: 42.0
+Reg: GB-4444-24 | Capacity: 50 | Company: STC | fare for 10 km: 40.0
+Reg: GV-5555-24 | Capacity: 40 | Company: OA | Wi-Fi: Yes | fare for 10 km: 60.0
 
 === Rules ===
 PASS: getRegistrationNumber() is final
@@ -229,7 +229,7 @@ PASS: Trotro overrides calculateFare()
 PASS: Taxi overrides calculateFare()
 PASS: VipBus overrides calculateFare()
 
-Passed: 38   Failed: 0
+Passed: 28   Failed: 10
 ```
 
 ### Class hierarchy
