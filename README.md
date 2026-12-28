@@ -1,8 +1,8 @@
 # DCIT 201 Assignment 1: Java
 
-**Full name:** Tsakele-Larsey Perez Nii Nai
-**Student ID:** 22444581
-**Repository:** https://github.com/perez-larsey/dcit201-assignment1-java-22444581
+Full name: Tsakele-Larsey Perez Nii Nai
+Student ID: 22444581
+Repository: https://github.com/perez-larsey/dcit201-assignment1-java-22444581
 
 Each question is in its own folder: `q1-encapsulation`, `q2-inheritance`, `q3-polymorphism` and `q4-abstraction`.
 
